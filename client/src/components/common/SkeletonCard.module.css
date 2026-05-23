@@ -1,0 +1,51 @@
+/* SkeletonCard.module.css */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.line1 {
+  height: 14px;
+  width: 70%;
+  border-radius: 4px;
+}
+
+.line2 {
+  height: 12px;
+  width: 40%;
+  border-radius: 4px;
+}
+
+.middle {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.stat {
+  height: 36px;
+  width: 60px;
+  border-radius: 6px;
+}
+
+.right {
+  display: flex;
+  gap: 0.375rem;
+}
+
+.btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+}
